@@ -1,15 +1,10 @@
-# PASARIN: Proactive Agent for Market Surplus Redistribution
-### Sistem Multi-Agen Berbasis Agentic AI untuk Penyelamatan & Redistribusi Surplus Sayur-Buah Pasar Tradisional
+# PASARIN
 
-![Next.js 16](https://img.shields.io/badge/Next.js-16.4.5-black?style=flat-square&logo=next.js)
-![React 19](https://img.shields.io/badge/React-19.2.8-blue?style=flat-square&logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue?style=flat-square&logo=typescript)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4.0-38bdf8?style=flat-square&logo=tailwind-css)
-![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL_15-3ecf8e?style=flat-square&logo=supabase)
-![Vercel](https://img.shields.io/badge/Vercel-Edge_Platform-black?style=flat-square&logo=vercel)
-![Academic Project](https://img.shields.io/badge/FTUI-Rekayasa_Perangkat_Lunak_2026-teal?style=flat-square)
+PASARIN helps vendors at Pasar Kramat Jati move surplus produce to local shops and community kitchens. Vendors list lots, buyers and kitchens claim produce, managers coordinate allocations, couriers handle delivery, maggot centers receive unsuitable surplus, and admins oversee the platform.
 
----
+    List produce ? reserve stock ? verify payment ? deliver ? settle
+
+The Next.js application uses PostgreSQL, Prisma, and Supabase. The verification work covers concurrent checkout and repeat payment notifications. See the [escrow checks](scripts/test_qris_escrow.ts) and [case study](https://www.marshaal.cv/works/pasarin).
 
 ## 📌 Ringkasan Eksekutif & Latar Belakang Masalah
 
